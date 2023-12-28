@@ -1,3 +1,3 @@
-Welcome to the Web-App-DevOps-Project wiki!
+# Welcome to the Web-App-DevOps-Project wiki!
 
-This will be the initial page which links to different areas od the project
+## This will be the initial page which links to different areas od the project
