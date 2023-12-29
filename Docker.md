@@ -6,7 +6,7 @@
 3. Copying the files from the local machine to the container (COPY)
 4. Installing the ODBC driver to ensure the db works correctly (RUN)
 5. Installing pip so that we might be able to use the same to install the packages within the requirements doc (RUN)
-6. Installing the packages within he requirements doc (RUN)
+6. Installing the packages within the requirements doc (RUN)
 7. Exposing the port we wish to connect to the container with (EXPOSE)
 8. The command to run at startup within the container to launch our app (CMD)
 
