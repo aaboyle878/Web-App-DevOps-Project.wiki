@@ -6,3 +6,4 @@
 ### Docker <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Docker
 ### Cloud Resource Provisioning <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Cloud-Resource-Provisioning
 ### Kubernetes Manifest <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Kubernetes-Manifest
+### Kubernetes Deployment <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Kubernetes-Deployment
