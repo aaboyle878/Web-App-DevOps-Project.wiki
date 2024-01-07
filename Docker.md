@@ -1,6 +1,6 @@
-# Containerization Process
+# Containerisation Process
 
-## To containerise the application it required a number of considerations:
+To containerise the application it required a number of considerations:
 1. The base python image we wish to use to run the app in this case we used the Python:3.8-slim (FROM)
 2. The working directory for the project within the container and ensuring it was there if required (RUN and/or WORKDIR)
 3. Copying the files from the local machine to the container (COPY)
