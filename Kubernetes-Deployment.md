@@ -1,0 +1,10 @@
+### Applying the manifest file
+For deploying the manifest file to the cluster a similar approach was taken to that of terraform in which a dry run was initiated to ensure the changes being made were expected using the `kubectl diff -f application-manifest.yaml` as this compares the current kubernetes configuration within the cluster against the newly proposed manifest file similar to `terraform plan`. When all was reviewed and the service and deployment looked good the manifest was applied using `kuberctl apply -f application-manifest.yaml` and for here the service and deployment were created.
+
+### Checking the deployment
+After apllying the manifest file there were a number of cammands used to check the deployment had been successful and ultimately validate the app was working by connecting to the container via port forwarding from the local machine. Some of the command used to check the deployment were:
+- `kubectl get deployments`- this command returns deployment name, number of pods ready/avaliable out of those specified in the yaml, number of pods using the latest manifest file, number of pods availbe to serve incoming requests, and finally how long the pods have been running
+- `kubectl get pods`- shows the pod name, how many containers are running on the on the pod in a ready state, the status of the pod i.e if it is running or there have been any issues, number of restarts, and pod age
+- `kubectl get pods --show-labels`- this shows the same as the above with the addition of the labels column 
+- `kubectl get services`- this returns the serive name, type, internal ClusterIP, external/public facing IP, port and protocol mapping, and age
+- `kubectl port-forward <pod-name> 5000:5000`- this command will allow us to connect to the named container via localhost or `127.0.0.1` on port 5000 i.e `127.0.0.1:5000`
