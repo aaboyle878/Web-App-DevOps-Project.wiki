@@ -4,3 +4,4 @@
 
 ### Feature: Delivery Date https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Delivery-Date
 ### Docker https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Docker
+### Cloud Resource Provisioning https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Cloud-Resource-Provisioning
