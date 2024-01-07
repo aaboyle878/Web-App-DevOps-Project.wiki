@@ -27,5 +27,5 @@ However this was resolved by updating the billing for the project.
 This was resolved by adding the username to the repository field withint he task i.e. `repository: username/app_name`
 
 #### Phase 2 
-This phase introduce the use the of the Kubernetes service connection to apply our manifest/config file and as such followed the approach in the [Checking Deployment](#checking-the-deployment) where we connected to the cluster via the shell and checked everything was running as expect using our `kubectl` command then also checking the deployment on our local machine via port forwarding. <br> \
+This phase introduce the use the of the Kubernetes service connection to apply our manifest/config file and as such followed the approach in the [Checking Deployment](#https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Kubernetes-Deployment) where we connected to the cluster via the shell and checked everything was running as expect using our `kubectl` command then also checking the deployment on our local machine via port forwarding. <br> \
 An issue that was encourtered during this phase of the deployment was due to the manifest file being localed in the wrong place however this was rectified by moving the yaml file for the child directory into the parent.
