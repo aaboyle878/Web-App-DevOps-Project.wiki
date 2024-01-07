@@ -8,3 +8,4 @@ This will be the initial page which links to different areas of the projects des
 ### Kubernetes Deployment <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Kubernetes-Deployment
 ### Azure Pipeline <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Azure-Pipeline
 ### Monitoring <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Monitoring
+### Secrets <br> https://github.com/aaboyle878/Web-App-DevOps-Project/wiki/Secrets-Management-Integration
