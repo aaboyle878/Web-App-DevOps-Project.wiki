@@ -44,3 +44,4 @@ In some situations the response to alerts can be very clear, however when it com
 4. Retrieve and view log data for the metric triggered using log analytics queries to help better diagnose the issue and perform root cause analysis
 5. Take remediation steps if urgent fix is required (if time allows this will be the planning of remediation steps)
 6. (Apply plan from previous step) 
+7. Create record of issue and steps taken to resolve so that should a common problem arise it can serve as a point of reference
