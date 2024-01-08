@@ -21,4 +21,15 @@ As stated this chart showcases the average transfer rates in and out of the clus
 
 ## Logs
 
+Some of the logs analysed were:
+
+- Average Node CPU Usage Percentage per Minute <br> Similarly to the chart on Node CPU using this log will return similar results but in a written format that will allow for a more granular and text based approach with the option for customisation of the query to fine turn the output as required
+- Average Node Memory Usage Percentage per Minute <br> In the same way we use CPU allocation to determine performance within the cluster the logs for memory use allow us to do the same and they detail which resources are making the most frequent calls and use the most memory and from this we can plan further cluster provisioning e.g volumes or investigate why these resources are so memory hungry 
+- Pods Counts with Phase <br> These logs detail the life events of each pod within the cluster an as such allow us to ensure even workload distribution and further inspect pods with undesirable states it also allows us to monitor the time it takes for new pods to become live which can be a useful performance indicator for cluster health 
+- Warning in Container Logs <br> This log is a key term search and for the purposes of this project we have are checking for warnings within the containers in an ideal world this log would always be empty however when things do go wrong it can be our most valuable resource. As can be seen in the image below at present there are no warnings however due to the nature of this query it can be used to check on a board range of terms
+![WarningsQueryResults](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/74e1ea32-8940-415b-9790-81c7e9578430)
+- Monitoring Kubernetes Events <br> This log set contains information about Kubernetes events e.g. pod scheduling, scaling activities, and errors, and can serve as a granular insight into cluster performance and health
+
 ## Alarms
+![Alerts](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/2516b95b-62e3-4924-be95-6b24e7f1361a)
+The above are some of the alerts currently set up within the cluster to trigger should the specified resource breach a threshold amount of 80%/90% should this threshold be breached it will trigger the sending of an `alert` (the alert to be sent in our case will be an email however you can configure the sending of sms also) to a specified action group which will contain a list of defined user for whom the alert will be sent to. When the alert has been received it is then at the discretion of the responding team to investigate why the alert was trigger and take the appropriate measure to rectify everything. 
