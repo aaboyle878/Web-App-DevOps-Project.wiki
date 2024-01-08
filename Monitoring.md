@@ -15,7 +15,8 @@ This chart similarly to Node CPU tracks a single metric and does such to make it
 We track two metrics within this chart one for the max disk usage for which we have an alert set up to notify when the disk usage has breached a specified threshold and additionally the average disk usage comparing these metrics against each other can prove to be useful in events where the alert has been triggered and can prove useful when making plans for the future off the cluster
  - ### Bytes Read and Written per Second
 <pr> Monitoring data I/O can prove vital when identifying potential performance bottlenecks. The purpose of this chart is to visual data transfer rates.
-![image](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/d1216086-8690-413e-a856-fabbcda36526)
+![I/O](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/b256059c-823f-4fd8-ad40-c51f11101c6c)
+As stated this chart showcases the average transfer rates in and out of the cluster as as can be seen in the image above shows spikes on the incoming traffic when a connection is established and an action applied either to the cluster or within the applications, these spikes can be key performance indicator for the cluster when it comes to lagging processing times as it allows us to view when the bottleneck might have begun and form there we can use this data along side some of our other configured charts for root cause analysis not only this but when there are large amounts of unexpected incoming activity this could be a an indication of security issues.
 
 
 ## Logs
