@@ -14,7 +14,9 @@ This chart similarly to Node CPU tracks a single metric and does such to make it
 ![UsedDisk](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/b0e46168-3388-47eb-84a5-106f72b6e369)
 We track two metrics within this chart one for the max disk usage for which we have an alert set up to notify when the disk usage has breached a specified threshold and additionally the average disk usage comparing these metrics against each other can prove to be useful in events where the alert has been triggered and can prove useful when making plans for the future off the cluster
  - ### Bytes Read and Written per Second
-<pr> Monitoring data I/O is crucial for identifying potential performance bottlenecks. This chart provides insights into data transfer rates.
+<pr> Monitoring data I/O can prove vital when identifying potential performance bottlenecks. The purpose of this chart is to visual data transfer rates.
+![image](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/d1216086-8690-413e-a856-fabbcda36526)
+
 
 ## Logs
 
