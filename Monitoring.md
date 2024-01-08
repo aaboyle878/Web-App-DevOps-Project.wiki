@@ -33,3 +33,14 @@ Some of the logs analysed were:
 ## Alarms
 ![Alerts](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/2516b95b-62e3-4924-be95-6b24e7f1361a)
 The above are some of the alerts currently set up within the cluster to trigger should the specified resource breach a threshold amount of 80%/90% should this threshold be breached it will trigger the sending of an `alert` (the alert to be sent in our case will be an email however you can configure the sending of sms also) to a specified action group which will contain a list of defined user for whom the alert will be sent to. When the alert has been received it is then at the discretion of the responding team to investigate why the alert was trigger and take the appropriate measure to rectify everything. 
+
+
+## Response Strategies 
+
+In some situations the response to alerts can be very clear, however when it comes to our cluster it is always good to have a defined approach to dealing with situations should they arise. Should any of our alerts be triggered the main steps I would consider taking are:
+1. Checking the alert that was triggered
+2. Checking metric charts to see if the alert was triggered by a spike in activity or a gradual incline in activity
+3. Check against historical data for the metric to see if it has happened before/ is a common occurrence 
+4. Retrieve and view log data for the metric triggered using log analytics queries to help better diagnose the issue and perform root cause analysis
+5. Take remediation steps if urgent fix is required (if time allows this will be the planning of remediation steps)
+6. (Apply plan from previous step) 
