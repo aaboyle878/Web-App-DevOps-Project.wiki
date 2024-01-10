@@ -17,6 +17,6 @@ As Part of integrating our AKS deployment with Key Vault we need a service user 
 ### Python Libraries 
 As part of enabling secure authentication via the secrets manage some updates need to be made to the initial Flask Web App and the requirements.txt that is used with the docker file. 
 - `requirements.txt` <br> For this file we need to add the packages we wish to download when the docker image is building.The changes we made here are adding:
--  `azure-identity`
--  `azure-key vault-secrets`
+  - `azure-identity`
+  - `azure-key vault-secrets`
 - `app.py` <br> 
