@@ -19,4 +19,9 @@ As part of enabling secure authentication via the secrets manage some updates ne
 - `requirements.txt` <br> For this file we need to add the packages we wish to download when the docker image is building.The changes we made here are adding:
   - `azure-identity`
   - `azure-key vault-secrets`
-- `app.py` <br> 
+![requirements](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/4f066c60-2365-407d-8948-85821a774df6)
+- `app.py` <br> In the main application we import the required classes from the packages we have imported in this case they are:
+  - `ManagedIdentityCredential` <br> This class will allow for the retrieval of the the system managed identity we set up earlier and use it to authenticate with the cluster and the Key Vault to retrieve the secrets we require to connect the app to the host db
+  - `SecretClient` <br> This class contains the method/function we will use to access the content of the named secret that is passed as an agreement when it is called N.B. It is important when using the `get_secret` function that the name of the secret matches the one within the vault exactly otherwise it can cause issues with the deployment of the app e.g the deployment will fail due to pods being stuck in an error cycle. To retrieve the secret we will create an instance of the SecretClient Class which will have our Key Vault Host URL and the Managed Identity passed through as arguments.
+  - `key_vault_url` This is the path that member accounts with the necessary access can use to view the content of the Key vault, in the case of our app the only account with this access is the Kubelet managed identity
+![app.py_secrets_changes](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/92af6c5a-b337-4786-81b6-33d0f726e678)
