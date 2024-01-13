@@ -7,8 +7,10 @@ To automate the building and pushing of our image from the dockerfile to Dockerh
  - This will act similarly to a service account in the sense that when the piepline is executed it will all an agent to build the image and push it to docker for us rather than having to manually change the image version with each `docker push`
 - Creating a serivce connection to our Kubernetes cluster hosted on using AKS <br>
  -In much the same way the docker service connection acts as a service account for docker the same can be said for the Kubernetes service connection as it will allow us to apply any changes in our manifest/config file to the cluster and reduce the erro associated with inexperienced users using `kubectl` commands
-- Creating the azure-pipelines.yml file <br>
- - This file will house the pipeline trigger, agent pool and associated steps we wish to execute each time the pipeline runs, in our case we have set the trigger to main meaning that anytime there is a change to the main branch of the repo our pipeline shoudl detect the change build the image from scratch push to docker hub and then use the application manifest to deploy the image to the pods within out cluster 
+- Creating the azure-pipelines.yaml file <br>
+ - This file will house the pipeline trigger, agent pool and associated steps we wish to execute each time the pipeline runs, in our case we have set the trigger to main meaning that anytime there is a change to the main branch of the repo our pipeline shoudl detect the change build the image from scratch push to docker hub and then use the application manifest to deploy the image to the pods within out cluster as can be seen below 
+![pipeline.yaml](https://github.com/aaboyle878/Web-App-DevOps-Project/assets/65974028/275fd220-6b38-4b5b-ab6b-a20cf2749f3e)
+
 - Fixing any issues as they arose  
 
 ### Testing the pipeline 
